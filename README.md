@@ -39,5 +39,5 @@ The app takes the following medical parameters as input:
 ## 🚀 How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/viswanadhamsatyanarayana/heart-disease-project.git
-   cd heart-disease-project
+   git clone https://github.com/viswanadhamsatyanarayana22/Heart-Disease-Prediction.git
+   cd Heart-Disease-Prediction
